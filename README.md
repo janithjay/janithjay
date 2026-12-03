@@ -3,7 +3,7 @@
 </h1>
 
 ### 🎓 About Me
-✨ Software Engineering Intern | 🔧 Tech Enthusiast | ✔️ Problem Solver | Learning 🌱
+✨ Open Source Contributor | 🔧 Tech Enthusiast | ✔️ Problem Solver | Learning 🌱
 
 ### 🤝 Connect With Me
 <p align="left">
